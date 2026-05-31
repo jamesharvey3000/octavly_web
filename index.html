@@ -54,10 +54,34 @@
         </div>
     </section>
 
+    <section class="card" id="contact">
+        <h2>Get in touch</h2>
+        <p>Questions, feedback, or a beta request? Send us a note. We read every one.</p>
+        <form class="contact-form" data-form>
+            <label>
+                <span>Your name</span>
+                <input type="text" name="name" required autocomplete="name">
+            </label>
+            <label>
+                <span>Your email</span>
+                <input type="email" name="email" required autocomplete="email">
+            </label>
+            <label>
+                <span>Message</span>
+                <textarea name="message" rows="5" required></textarea>
+            </label>
+            <!-- honeypot: bots fill it; humans won't see it -->
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
+            <button type="submit">Send</button>
+            <p class="form-status" data-status></p>
+        </form>
+    </section>
+
     <footer>
         <a href="privacy.html">Privacy</a> ·
-        <a href="mailto:birdiesawyer@gmail.com">Contact</a>
+        <a href="#contact">Contact</a>
         <p style="margin-top:18px;">© 2026 Octavly</p>
     </footer>
+    <script src="contact.js"></script>
 </body>
 </html>
